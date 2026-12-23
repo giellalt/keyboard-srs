@@ -6,6 +6,9 @@ android:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-srs?channel=nightly&platform=mobile
     spellerPath: srs.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-srs
+    proofingTag: srs
   primary:
     layers:
       default: |
@@ -34,6 +37,9 @@ iOS:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-srs?channel=nightly&platform=mobile
     spellerPath: srs.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-srs
+    proofingTag: srs
   primary:
     layers:
       default: |
